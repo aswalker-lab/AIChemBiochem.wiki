@@ -1,1 +1,0 @@
-In this chapter we will discuss how to handle protein structural data in PDB files.
