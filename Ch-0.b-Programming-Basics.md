@@ -14,3 +14,16 @@ There are many other useful programming languages and some are more commonly use
 |  Java |   |
 |  Perl |   |
 |  Fortran | older language but still commonly used for math and modeling, including molecular modeling applications such as molecular dynamics  |
+# Ways to program in python
+There are several different ways to program in python. You can write the code as you execute it a terminal, you can prewrite your code as a .py file and then run it, or you can use Jupyter Notebooks. You can use any text editor to prewrite your code as a .py but it is easier to use what is called an integrated development environment (IDE). These will generally color code your code in a way that is helpful for the language you are using and also provide a range of development tools. You can also generally run your code directly through an IDE, although you can also use a terminal to run your python code using the command:
+<br/>
+``
+$python script_name.py``
+<br/>
+Writing a .py file is best for complex programs or programs that have long run times, this allows you to run your code on a computing cluster so that you do not need to leave your computer running. Vanderbilt's computing cluster is ACCRE. I use the IDE spyder, which is available through the Anaconda distribution of python, which you can download here: https://www.anaconda.com/
+<br/>
+For instructional purposes, Jupyter notebooks are useful. They break the code into blocks in cells that can be run one at time with the code output being displayed in after the cell. Therefore, our interactive exercises will be written in Jupyter notebooks. Notebooks can also be run through Google Colab, which use the Google Cloud to run your code. This is useful if you need to use a GPU to run your code (as we will for some lessons) and to provide a standardized computer to install any modules which can help avoid issues that might happen on specific computers or operating systems with some modules. All notebooks are provided through this Github and a version is also available through GoogleColab.
+# Good programming practices
+## Coding style
+## Commenting
+## Testing and debugging
