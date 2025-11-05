@@ -1,1 +1,0 @@
-In this chapter we will introduce data visualization using matplotlib
