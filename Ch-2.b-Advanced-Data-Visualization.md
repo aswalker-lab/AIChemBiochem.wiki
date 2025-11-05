@@ -1,0 +1,1 @@
+In this chapter we will discuss more advanced data visualization using matplotlib and seaborn
