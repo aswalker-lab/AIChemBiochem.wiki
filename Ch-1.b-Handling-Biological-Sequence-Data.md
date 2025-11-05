@@ -1,0 +1,1 @@
+In this chapter we will discuss how to handle biological sequence data in Biopython
