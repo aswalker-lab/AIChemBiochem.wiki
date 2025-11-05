@@ -1,2 +1,1 @@
-# Introduction to Programming and AI in Chemistry and Biochemistry
 In this section we will cover the importance of programming and AI in chemistry and biochemistry, highlighting some notable examples in the literature. We will also summarize the course content.
