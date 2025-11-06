@@ -25,5 +25,6 @@ Writing a .py file is best for complex programs or programs that have long run t
 For instructional purposes, Jupyter notebooks are useful. They break the code into blocks in cells that can be run one at time with the code output being displayed in after the cell. Therefore, our interactive exercises will be written in Jupyter notebooks. Notebooks can also be run through Google Colab, which use the Google Cloud to run your code. This is useful if you need to use a GPU to run your code (as we will for some lessons) and to provide a standardized computer to install any modules which can help avoid issues that might happen on specific computers or operating systems with some modules. All notebooks are provided through this Github and a version is also available through GoogleColab.
 # Good programming practices
 ## Coding style
+Programming languages have specific guidelines for the style their code should be written in. These include things like capitalization of variable or function names, number of spaces for an indent, etc. We will not cover Python style in this course and you will not be graded on Python style. But if you would like to learn it you can see the official style guidelines here: https://peps.python.org/pep-0008/
 ## Commenting
 ## Testing and debugging
