@@ -10,3 +10,4 @@ In this section we will cover the importance of programming and AI in chemistry 
 # AI in Materials Chemistry
 # AI in Analytical Chemistry
 # AI in Natural Products Chemistry
+# AI Scientists and Lab Automation
