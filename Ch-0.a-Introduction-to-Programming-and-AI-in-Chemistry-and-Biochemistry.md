@@ -24,7 +24,10 @@ AI in structural biology is perhaps one of the most notable successful examples 
 # References
 Baek, M.; DiMaio, F.; Anishchenko, I.; Dauparas, J.; Ovchinnikov, S.; Lee, G. R.; Wang, J.; Cong, Q.; Kinch, L. N.; Schaeffer, R. D.et al. Accurate prediction of protein structures and interactions using a three-track neural network. Science 2021, 373 (6557), 871.
 <br/>
+<br/>
 Jumper, J.; Evans, R.; Pritzel, A.; Green, T.; Figurnov, M.; Ronneberger, O.; Tunyasuvunakool, K.; Bates, R.; Zidek, A.; Potapenko, A.et al. Highly accurate protein structure prediction with AlphaFold. Nature 2021, 596 (7873), 583.
 <br/>
+<br/>
 Krishna, R.; Wang, J.; Ahern, W.; Sturmfels, P.; Venkatesh, P.; Kalvet, I.; Lee, G. R.; Morey-Burrows, F. S.; Anishchenko, I.; Humphreys, I. R.et al. Generalized biomolecular modeling and design with RoseTTAFold All-Atom. Science 2024, 384 (6693), eadl2528.
+<br/>
 <br/>
