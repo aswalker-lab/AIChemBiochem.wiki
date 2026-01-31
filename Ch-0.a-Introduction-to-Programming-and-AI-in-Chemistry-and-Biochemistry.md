@@ -10,7 +10,9 @@ ML - machine learning is a subset of AI, it includes programs that learns output
 <br/>
 Colloquially, people often use AI and ML interchangeably or limit use of AI to more advanced programs, such as large language models like ChatGPT while sometimes only using ML to describe simplistic models and not using it to describe ANNs, however ML technically includes both of these. Another term, Deep Learning is refers only to ANNs with many layers.
 # AI in Chemistry and Biochemistry
+AI has been used in almost every subfield of chemistry and biochemistry, more extensively in some than in others. Below I will briefly overview some examples in various subfields. These topics will be discussed in more detail later in the course.
 # AI in Structural Biology
+AI in structural biology is perhaps one of the most notable successful examples of AI applied to biochemistry. While there were many incremental advances over time (which we will not discuss here), AlphaFold2 was a major advance in the use of AI to predict protein structure from protein sequence (Jumper et al). AlphaFold2 represented the first method capable of accurately predicting protein structure from sequence for many different protein families. Since AlphaFold2, there have been many additional methods reported including AlphaFold3, RoseTTAFold (Baek et al) and RoseTTAFold-All Atom (Krishna et al), ESM-Fold, Chai, Boltz, and many others. While AlphaFold2 originally only had support for modeling proteins consisting of the 20 canonical amino acids, some of the more recently reported methods can model posttranslational modifications, noncanonical amino acids, ligands, metal ions, DNA, and RNA, although often with lower accuracy than proteins alone.
 # AI in Drug Discovery
 # AI in Protein and Peptide Design
 # AI in 'omics
@@ -20,3 +22,9 @@ Colloquially, people often use AI and ML interchangeably or limit use of AI to m
 # AI in Natural Products Chemistry
 # AI Scientists and Lab Automation
 # References
+Baek, M.; DiMaio, F.; Anishchenko, I.; Dauparas, J.; Ovchinnikov, S.; Lee, G. R.; Wang, J.; Cong, Q.; Kinch, L. N.; Schaeffer, R. D.et al. Accurate prediction of protein structures and interactions using a three-track neural network. Science 2021, 373 (6557), 871.
+<br/>
+Jumper, J.; Evans, R.; Pritzel, A.; Green, T.; Figurnov, M.; Ronneberger, O.; Tunyasuvunakool, K.; Bates, R.; Zidek, A.; Potapenko, A.et al. Highly accurate protein structure prediction with AlphaFold. Nature 2021, 596 (7873), 583.
+<br/>
+Krishna, R.; Wang, J.; Ahern, W.; Sturmfels, P.; Venkatesh, P.; Kalvet, I.; Lee, G. R.; Morey-Burrows, F. S.; Anishchenko, I.; Humphreys, I. R.et al. Generalized biomolecular modeling and design with RoseTTAFold All-Atom. Science 2024, 384 (6693), eadl2528.
+<br/>
