@@ -35,6 +35,7 @@ Comments are lines in your code that are not actually run as part of the code an
 Block comment, everything in between the lines with the quotes will be in the comment.
 """
 ````
-<br/>
+
 
 ## Testing and debugging
+You should always test your code to make sure it is working as expected. This can be done manually, but the more formal way to do it is through unit testing, where you write tests to make sure individual components and methods in your code work as expected. Debugging is the process of fixing bugs or portions of your code that cause unexpected or undesired behavior. It can sometimes be challenging to find the source of a bug. One fast way of doing this is to add print statements to print variable values at various points in your code, to make sure your variables have the value you expect. A more thorough way to debug is to use debugging tools, often available in IDEs. These tools allow you to go through your code step by step and make sure it is behaving as expected. Because the code we will be writing for this class is relatively short, we will not be covering unit testing and debugging tools.
