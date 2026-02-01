@@ -39,3 +39,18 @@ Block comment, everything in between the lines with the quotes will be in the co
 
 ## Testing and debugging
 You should always test your code to make sure it is working as expected. This can be done manually, but the more formal way to do it is through unit testing, where you write tests to make sure individual components and methods in your code work as expected. Debugging is the process of fixing bugs or portions of your code that cause unexpected or undesired behavior. It can sometimes be challenging to find the source of a bug. One fast way of doing this is to add print statements to print variable values at various points in your code, to make sure your variables have the value you expect. A more thorough way to debug is to use debugging tools, often available in IDEs. These tools allow you to go through your code step by step and make sure it is behaving as expected. Because the code we will be writing for this class is relatively short, we will not be covering unit testing and debugging tools.
+
+#Example code
+To learn some of the basics of python, I have provided two Jupyter notebooks with example code, you can find these in the [0_ProgrammingBasics](https://github.com/aswalker-lab/AIChemBiochem/tree/main/0_ProgrammingBasics) folder of this repository. To run the code, you can either download or clone the whole repository, or download these individual notebook files. If you have Anaconda installed, you can then start Jupyter and open these notebooks to run them. You can also run these notebooks through Google Colab. You will need a gmail/google account to use Google Colab.
+<br/>
+The first notebook can be accessed on Google Colab through the following URL:<br/>
+https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/0_ProgrammingBasics/0.1%20Programming%20Basics%20in%20Python.ipynb
+<br/>
+And the second through: <br/>
+https://colab.research.google.com/aswalker-lab/AIChemBiochem/blob/main/0_ProgrammingBasics/0.2%20Python%20classes%20and%20functions.ipynb
+<br/>
+If you would like to make changes and save them, you can make your own copy of the notebook through File->Save a copy in Drive
+<br/>
+This will save a copy of your notebook in your Google Drive
+<br/>
+Before running your code in Google Colab, you will need to connect to a runtime. This gives you access to a CPU or GPU on Google cloud servers where the code will run. To check what type of runtime you will get click the dropdown arrow in the upper right corner and then click "Change runtime type". You should have Python 3 as the runtime type and CPU as the Hardware Accelerator as shown in the image. For some future examples, you may want to use GPU to make the code run faster - I will specify when you should use GPU. Otherwise, assume you can use CPU.
