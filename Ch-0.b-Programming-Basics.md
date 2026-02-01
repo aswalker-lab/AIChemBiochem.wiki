@@ -29,11 +29,11 @@ Variable names should be informative and you should have an understanding of the
 ## Commenting
 Comments are lines in your code that are not actually run as part of the code and can be used to provide information about what the code is doing. You should comment your code, line comments can be indicated with a # character and block comments begin and end with three " characters, comments should be informative and can be used to remind yourself of what different parts of the code do and also communicate to others who may be reading your code. Example of how comments look:
 <br/>
-``
-#single line comment<br/>
-"""<br/>
-Block comment, everything in between the lines with the quotes will be in the comment.<br/>
+````
+#single line comment
 """
-``
+Block comment, everything in between the lines with the quotes will be in the comment.
+"""
+````
 <br/>
 ## Testing and debugging
