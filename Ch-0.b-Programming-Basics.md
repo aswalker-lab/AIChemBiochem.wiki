@@ -8,11 +8,11 @@ There are many other useful programming languages and some are more commonly use
 | language  |common applications   |   
 |---|---|
 |  R | statistical analysis, data visualization  |
-|  C |   |
-|  C++ |   |
+|  C |  applications that require speed, systems level programming (operating systems, running devices) |
+|  C++ | similar to C but with more features  |
 |  Matlab | math, data visualization, processing of instrument data (common for chemistry instrumentation)  |
-|  Java |   |
-|  Perl |   |
+|  Java | used for many things, especially useful for apps where graphical user interface is needed  |
+|  Perl |  previously used often in bioinformatics, but python is more common now |
 |  Fortran | older language but still commonly used for math and modeling, including molecular modeling applications such as molecular dynamics  |
 # Ways to program in python
 There are several different ways to program in python. You can write the code as you execute it a terminal, you can prewrite your code as a .py file and then run it, or you can use Jupyter Notebooks. You can use any text editor to prewrite your code as a .py but it is easier to use what is called an integrated development environment (IDE). These will generally color code your code in a way that is helpful for the language you are using and also provide a range of development tools. You can also generally run your code directly through an IDE, although you can also use a terminal to run your python code using the command:
