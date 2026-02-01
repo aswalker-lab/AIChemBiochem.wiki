@@ -57,6 +57,6 @@ Before running your code in Google Colab, you will need to connect to a runtime.
 ![figure showing how to select runtime type](https://github.com/aswalker-lab/AIChemBiochem/blob/main/0_ProgrammingBasics/figures/goolge_colab.png)
 How to select runtime type, the red circle indicates the arrow you need to click on to get this window.
 <br/>
-Once you have confirmed you have the correct runtime type, click the button next to that arrow to start the run time.
+Once you have confirmed you have the correct runtime type, click the Connect or Resume button next to that arrow to start the run time.
 <br/>
 You can then run all cells by clicking "Run All" in the top menu. Or click the play button next to individual cells to just run those. This latter option is useful if you want to edit the code in one cell and then see how it changes the output.
