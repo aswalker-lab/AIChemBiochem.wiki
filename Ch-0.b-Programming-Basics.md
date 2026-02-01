@@ -54,3 +54,4 @@ If you would like to make changes and save them, you can make your own copy of t
 This will save a copy of your notebook in your Google Drive
 <br/>
 Before running your code in Google Colab, you will need to connect to a runtime. This gives you access to a CPU or GPU on Google cloud servers where the code will run. To check what type of runtime you will get click the dropdown arrow in the upper right corner and then click "Change runtime type". You should have Python 3 as the runtime type and CPU as the Hardware Accelerator as shown in the image. For some future examples, you may want to use GPU to make the code run faster - I will specify when you should use GPU. Otherwise, assume you can use CPU.
+![figure showing how to select runtime type](https://github.com/aswalker-lab/AIChemBiochem/blob/main/0_ProgrammingBasics/figures/goolge_colab.png)
