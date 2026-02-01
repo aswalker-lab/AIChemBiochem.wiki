@@ -40,7 +40,7 @@ Block comment, everything in between the lines with the quotes will be in the co
 ## Testing and debugging
 You should always test your code to make sure it is working as expected. This can be done manually, but the more formal way to do it is through unit testing, where you write tests to make sure individual components and methods in your code work as expected. Debugging is the process of fixing bugs or portions of your code that cause unexpected or undesired behavior. It can sometimes be challenging to find the source of a bug. One fast way of doing this is to add print statements to print variable values at various points in your code, to make sure your variables have the value you expect. A more thorough way to debug is to use debugging tools, often available in IDEs. These tools allow you to go through your code step by step and make sure it is behaving as expected. Because the code we will be writing for this class is relatively short, we will not be covering unit testing and debugging tools.
 
-#Example code
+# Example code
 To learn some of the basics of python, I have provided two Jupyter notebooks with example code, you can find these in the [0_ProgrammingBasics](https://github.com/aswalker-lab/AIChemBiochem/tree/main/0_ProgrammingBasics) folder of this repository. To run the code, you can either download or clone the whole repository, or download these individual notebook files. If you have Anaconda installed, you can then start Jupyter and open these notebooks to run them. You can also run these notebooks through Google Colab. You will need a gmail/google account to use Google Colab.
 <br/>
 The first notebook can be accessed on Google Colab through the following URL:<br/>
