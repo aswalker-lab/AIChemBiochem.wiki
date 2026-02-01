@@ -12,7 +12,7 @@ Colloquially, people often use AI and ML interchangeably or limit use of AI to m
 # AI in Chemistry and Biochemistry
 AI has been used in almost every subfield of chemistry and biochemistry, more extensively in some than in others. Below I will briefly overview some examples in various subfields. These topics will be discussed in more detail later in the course.
 # AI in Structural Biology
-AI in structural biology is perhaps one of the most notable successful examples of AI applied to biochemistry. While there were many incremental advances over time (which we will not discuss here), AlphaFold2 was a major advance in the use of AI to predict protein structure from protein sequence (Jumper et al). AlphaFold2 represented the first method capable of accurately predicting protein structure from sequence for many different protein families. Since AlphaFold2, there have been many additional methods reported including AlphaFold3, RoseTTAFold (Baek et al) and RoseTTAFold-All Atom (Krishna et al), ESM-Fold, Chai, Boltz, and many others. While AlphaFold2 originally only had support for modeling proteins consisting of the 20 canonical amino acids, some of the more recently reported methods can model posttranslational modifications, noncanonical amino acids, ligands, metal ions, DNA, and RNA, although often with lower accuracy than proteins alone.
+AI in structural biology is perhaps one of the most notable successful examples of AI applied to biochemistry. While there were many incremental advances over time (which we will not discuss here), AlphaFold2 was a major advance in the use of AI to predict protein structure from protein sequence (Jumper et al). AlphaFold2 represented the first method capable of accurately predicting protein structure from sequence for many different protein families. Since AlphaFold2, there have been many additional methods reported including AlphaFold3, RoseTTAFold (Baek et al) and RoseTTAFold-All Atom (Krishna et al), ESMFold (Lin et al), Chai (Chai Discovery Team), Boltz (Wohlwend et al), and many others. While AlphaFold2 originally only had support for modeling proteins consisting of the 20 canonical amino acids, some of the more recently reported methods can model posttranslational modifications, noncanonical amino acids, ligands, metal ions, DNA, and RNA, although often with lower accuracy than proteins alone.
 # AI in Drug Discovery
 # AI in Protein and Peptide Design
 # AI in 'omics
@@ -25,9 +25,16 @@ AI in structural biology is perhaps one of the most notable successful examples 
 Baek, M.; DiMaio, F.; Anishchenko, I.; Dauparas, J.; Ovchinnikov, S.; Lee, G. R.; Wang, J.; Cong, Q.; Kinch, L. N.; Schaeffer, R. D.et al. Accurate prediction of protein structures and interactions using a three-track neural network. Science 2021, 373 (6557), 871.
 <br/>
 <br/>
+Chai Discovery Team; Boitreaud, J.; Dent, J.; McPartlon, M.; Meier, J.; Reis, V.; Rogozhnikov, A.; Wu, K. Chai-1: Decoding the molecular interactions of life. bioRxiv 2024, DOI:10.1101/2024.10.10.615955 10.1101/2024.10.10.615955, 2024.10.10.615955.
+<br/>
+<br/>
 Jumper, J.; Evans, R.; Pritzel, A.; Green, T.; Figurnov, M.; Ronneberger, O.; Tunyasuvunakool, K.; Bates, R.; Zidek, A.; Potapenko, A.et al. Highly accurate protein structure prediction with AlphaFold. Nature 2021, 596 (7873), 583.
 <br/>
 <br/>
 Krishna, R.; Wang, J.; Ahern, W.; Sturmfels, P.; Venkatesh, P.; Kalvet, I.; Lee, G. R.; Morey-Burrows, F. S.; Anishchenko, I.; Humphreys, I. R.et al. Generalized biomolecular modeling and design with RoseTTAFold All-Atom. Science 2024, 384 (6693), eadl2528.
 <br/>
 <br/>
+Lin, Z.; Akin, H.; Rao, R.; Hie, B.; Zhu, Z.; Lu, W.; Smetanin, N.; Verkuil, R.; Kabeli, O.; Shmueli, Y.et al. Evolutionary-scale prediction of atomic-level protein structure with a language model. Science 2023, 379 (6637), 1123.
+<br/>
+<br/>
+Wohlwend, J.; Corso, G.; Passaro, S.; Getz, N.; Reveiz, M.; Leidal, K.; Swiderski, W.; Atkinson, L.; Portnoi, T.; Chinn, I.et al. B<span class="sc">oltz</span>-1 Democratizing Biomolecular Interaction Modeling. bioRxiv 2025, DOI:10.1101/2024.11.19.624167 10.1101/2024.11.19.624167, 2024.11.19.624167.
