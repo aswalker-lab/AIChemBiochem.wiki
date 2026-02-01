@@ -28,10 +28,12 @@ For instructional purposes, Jupyter notebooks are useful. They break the code in
 Variable names should be informative and you should have an understanding of the information a variable stores from the name. Exceptions to this rule are index variables used in a loop which can be single characters generally, i, j, and k. Programming languages have specific guidelines for the style their code should be written in. These include things like capitalization of variable or function names, number of spaces for an indent, etc. We will not cover Python style in this course and you will not be graded on Python style. But if you would like to learn it you can see the official style guidelines here: https://peps.python.org/pep-0008/
 ## Commenting
 Comments are lines in your code that are not actually run as part of the code and can be used to provide information about what the code is doing. You should comment your code, line comments can be indicated with a # character and block comments begin and end with three " characters, comments should be informative and can be used to remind yourself of what different parts of the code do and also communicate to others who may be reading your code. Example of how comments look:
+<br/>
 ``
-#single line comment
-"""
-Block comment, everything in between the lines with the quotes will be in the comment.
+#single line comment<br/>
+"""<br/>
+Block comment, everything in between the lines with the quotes will be in the comment.<br/>
 """
 ``
+<br/>
 ## Testing and debugging
