@@ -64,6 +64,6 @@ You can then run all cells by clicking "Run All" in the top menu. Or click the p
 # Exercise
 To practice what we've learned, complete Exercise 0 where you will write code to calculate molecular weight from molecular formula. Starter code is provided here: https://github.com/aswalker-lab/AIChemBiochem/tree/main/0_ProgrammingBasics
 <br/>
-You can run this on Google colab here: https://colab.research.google.com/github.com/aswalker-lab/AIChemBiochem/blob/main/0_ProgrammingBasics/Exercise%200.ipynb
+You can run this on Google colab here: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/0_ProgrammingBasics/Exercise%200.ipynb
 <br/>
 If you are using this for a course, follow any course-specific instructions for submitting code.
