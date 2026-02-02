@@ -60,3 +60,10 @@ How to select runtime type, the red circle indicates the arrow you need to click
 Once you have confirmed you have the correct runtime type, click the Connect or Resume button next to that arrow to start the run time.
 <br/>
 You can then run all cells by clicking "Run All" in the top menu. Or click the play button next to individual cells to just run those. This latter option is useful if you want to edit the code in one cell and then see how it changes the output.
+
+# Exercise
+To practice what we've learned, complete Exercise 0 where you will write code to calculate molecular weight from molecular formula. Starter code is provided here: https://github.com/aswalker-lab/AIChemBiochem/tree/main/0_ProgrammingBasics
+<br/>
+You can run this on Google colab here: https://colab.research.google.com/github.com/aswalker-lab/AIChemBiochem/blob/main/0_ProgrammingBasics/Exercise%200.ipynb
+<br/>
+If you are using this for a course, follow any course-specific instructions for submitting code.
