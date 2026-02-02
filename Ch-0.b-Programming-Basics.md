@@ -47,7 +47,7 @@ The first notebook can be accessed on Google Colab through the following URL:<br
 https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/0_ProgrammingBasics/0.1%20Programming%20Basics%20in%20Python.ipynb
 <br/>
 And the second through: <br/>
-https://colab.research.google.com/aswalker-lab/AIChemBiochem/blob/main/0_ProgrammingBasics/0.2%20Python%20classes%20and%20functions.ipynb
+https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/0_ProgrammingBasics/0.2%20Python%20classes%20and%20functions.ipynb
 <br/>
 If you would like to make changes and save them, you can make your own copy of the notebook through File->Save a copy in Drive
 <br/>
