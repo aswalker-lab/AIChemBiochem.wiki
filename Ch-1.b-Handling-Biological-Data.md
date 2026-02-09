@@ -11,3 +11,9 @@ Example that shows DNA sequence portion of a genbank file:
 ![figure showing example genbank sequence region](https://github.com/aswalker-lab/AIChemBiochem/blob/main/1b_HandlingBioData/genbank_dna_seq.png)
 <br/>
 Biopython provides methods for reading and writing both fasta and genbank files, as well as for translating DNA to protein sequences.
+# Pandas
+Pandas is a module for managing data in python. Pandas can create dataframes which are tables of data. It can store different python objects, including strings for sequences of protein or nucleic acids.
+# Example code
+Example reading fasta and genbank files: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/1b_HandlingBioData/1b_1%20Intro%20to%20Biopython.ipynb
+<br/>
+Example loading data on protein using pandas: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/1b_HandlingBioData/1b_2%20Pandas%20and%20Biological%20Data.ipynb
