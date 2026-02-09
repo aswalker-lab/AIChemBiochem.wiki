@@ -20,3 +20,6 @@ Rdkit example code:
 https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/1a_HandlingChemistryData/1a_1%20Intro%20to%20RdKit.ipynb
 <br/>
 Pandas for chemistry data: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/1a_HandlingChemistryData/1a_2%20Pandas%20and%20Chemistry%20Data.ipynb
+<br/>
+If you choose to run this second notebook in Google Colab, you will need to upload the delaney.csv data, which is available from the main github page. To do that click on the folder icon on the left hand panel of the Colab interface and then click the upload button:
+![upload instructions](https://github.com/aswalker-lab/AIChemBiochem/blob/main/1a_HandlingChemistryData/Google_colab_upload.png)
