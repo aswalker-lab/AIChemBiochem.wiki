@@ -17,3 +17,6 @@ Pandas is a module for managing data in python. Pandas can create dataframes whi
 Example reading fasta and genbank files: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/1b_HandlingBioData/1b_1%20Intro%20to%20Biopython.ipynb
 <br/>
 Example loading data on protein using pandas: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/1b_HandlingBioData/1b_2%20Pandas%20and%20Biological%20Data.ipynb
+<br/>
+If you choose to use the Google Colab for the second example code, you will need to upload the csv file with protein data which you can download from the Github.  To do that click on the folder icon on the left hand panel of the Colab interface and then click the upload button:
+![upload instructions](https://github.com/aswalker-lab/AIChemBiochem/blob/main/1a_HandlingChemistryData/Google_colab_upload.png)
