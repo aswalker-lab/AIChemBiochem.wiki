@@ -11,7 +11,7 @@ Molecular fingerprints are a vector of 0 and 1s that represent a molecule. There
 Fingerprints can be used as a measure of how similar two molecules are. The most common way to do this is with Tanimoto similarity, which is the ratio of shared features between two fingerprints to the number of total features across the two fingerprints. Tanimoto similarity ranges from 0 to 1, with higher numbers representing more similar  RDkit provides methods both for calculating various fingerprints and Tanimoto similarity.
 
 # Pandas
-Pandas is a module for managing data in python. Pandas ca create dataframes which are tables of data. It can store different python objects, including strings for smiles and RDkit Mol objects.
+Pandas is a module for managing data in python. Pandas can create dataframes which are tables of data. It can store different python objects, including strings for smiles and RDkit Mol objects.
 
 # Example code
 You can find example code in the github repository or access through google colab: 
