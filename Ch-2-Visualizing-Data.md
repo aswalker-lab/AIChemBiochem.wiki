@@ -9,8 +9,9 @@ where n_bins is the number of bins you want your data to be segmented into. See 
 <br/>
 Before comparing two datasets, you want to know if your data is normally distributed. If you have sufficient number of datapoints, there are statistical tests you can use to check if your data is normally distributed. You likely need at least 20-30 datapoints to start detecting deviations from the normal distribution, at lower datapoints your test will likely be underpowered and can give a p-value >> 0.05 even if the data is not normally distributed. Also with too many data points, the test may be oversensitive to some slight deviations and give a low p-value for data that is only slightly off from normally distributed. Tests for normality include Shapiro-Wilk (better for smaller datasets) and D'Agostino-Pearson (better for larger datasets). To run these:
 <br/>
-`W, p = shapiro(data)
-stat, p = normaltest(data1)`
+`W, p = shapiro(data)`
+<br/>
+`stat, p = normaltest(data1)`
 <br/>
 The values returned are the statistic for the test and the associated p-value.
 If in doubt, you can always use a non-parametric test if you do not know if your data is normally distributed.
