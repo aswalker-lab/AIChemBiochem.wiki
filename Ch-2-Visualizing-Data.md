@@ -15,5 +15,15 @@ Before comparing two datasets, you want to know if your data is normally distrib
 <br/>
 The values returned are the statistic for the test and the associated p-value.
 If in doubt, you can always use a non-parametric test if you do not know if your data is normally distributed.
+<br/>
+Non-parametric tests - those that do not assume the data follows a specific distribution include Kolmogorov-Smirnov and Mann Whitney U test, you can also use these tests for normally distributed data but they will generally have lower power to detect differences. These tests can be imported from scipy and then run:
+<br/>
+`from scipy.stats import ks_2samp, mannwhitneyu`
+<br/>
+`ks_stat, ks_p = ks_2samp(data1, data2)`
+<br/>
+`t_stat, t_p = ttest_ind(data1, data2, equal_var=False)`
+<br/>
+Kolmogorov-Smirnov compares the distributions of the two datasets, while Mann Whitney U ranks all samples from both datasets and then compares those ranks, so it is more to see if one dataset has significantly more samples of a higher rank than the other.
 # Ch 2.b advanced visualization in matplotlib and seaborn
 Material will be added later
