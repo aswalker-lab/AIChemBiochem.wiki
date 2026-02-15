@@ -41,5 +41,24 @@ We can also make bar graphs in matplotlib to show comparisons, to make a bar gra
 <br/>
 See example code for details on how to add indicators of significance.
 
+## Correlation
+To visualize correlation we can use matplotlib to make a scatter plot:
+<br/>
+`plt.scatter(x, y)`
+<br/>
+We can calculate Pearson's correlation or Spearman's correlation, Spearman's correlation is better for nonlinear correlations:
+<br/>
+`pearson_corr, pearson_p = pearsonr(x, y)`
+<br/>
+`spearman_corr, spearman_p = spearmanr(x, y)`
+<br/>
+We can also fit the data to a linear regression using scipy's linregress:
+<br/>
+`slope, intercept, r_value, p_value, std_err = linregress(x, y)`
+
+## Example code
+
+## Exercise
+
 # Ch 2.b advanced visualization in matplotlib and seaborn
 Material will be added later
