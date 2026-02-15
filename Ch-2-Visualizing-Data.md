@@ -33,6 +33,13 @@ If your data is normally distributed, you can use a t-test. Student's t-test can
 T test:
 <br/>
 `t_stat, t_p = ttest_ind(data1, data2, equal_var=False)` This is for Welch's set equal_var=True for Student's
+<br/>
+<br/>
+We can also make bar graphs in matplotlib to show comparisons, to make a bar graph in matplotlib
+<br/>
+`ax.bar(xpos, means, yerr=sems, capsize=6)` xpos is where on the x-axis you want each bar to show, means is the height of each bar, yerr is the error bars which could be standard error or standard deviation.
+<br/>
+See example code for details on how to add indicators of significance.
 
 # Ch 2.b advanced visualization in matplotlib and seaborn
 Material will be added later
