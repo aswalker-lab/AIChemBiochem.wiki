@@ -57,7 +57,8 @@ We can also fit the data to a linear regression using scipy's linregress:
 `slope, intercept, r_value, p_value, std_err = linregress(x, y)`
 
 ## Example code
-
+Example code can be found in the github or accessed through the following Colab"
+https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/2_Visualizing_data_and_stats/Visualizing%20Data%20and%20Stats.ipynb
 ## Exercise
 
 # Ch 2.b advanced visualization in matplotlib and seaborn
