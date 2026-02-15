@@ -25,5 +25,14 @@ Non-parametric tests - those that do not assume the data follows a specific dist
 `u_stat, u_p = mannwhitneyu(data1, data2, alternative="two-sided")` Two-sided looks for differences in both directions (higher and lower)
 <br/>
 Kolmogorov-Smirnov compares the distributions of the two datasets, while Mann Whitney U ranks all samples from both datasets and then compares those ranks, so it is more to see if one dataset has significantly more samples of a higher rank than the other.
+<br/>
+If your data is normally distributed, you can use a t-test. Student's t-test can be used if the variances are equal and Welch's t-test if they are not. Levene's test can be used to test if two samples have significantly different variances. As with testing normality, if you do not have enough samples you may get a p > 0.05 but that does not mean that the variances are the same. Levene's test:
+<br/>
+`lev_stat, lev_p = levene(data1, data2)`
+<br/>
+T test:
+<br/>
+`t_stat, t_p = ttest_ind(data1, data2, equal_var=False)` This is for Welch's set equal_var=True for Student's
+
 # Ch 2.b advanced visualization in matplotlib and seaborn
 Material will be added later
