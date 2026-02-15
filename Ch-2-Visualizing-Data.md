@@ -62,6 +62,7 @@ https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/2_
 <br/>
 You will need to upload the two_datasets_example and correlation_dataset csv files
 ## Exercise
+We will now apply what we've learned to look at correlations between molecular features and solubility (Chem exercise) or correlations between different elements of x-ray crystallography structures of proteins. Choose one of these exercises to complete.
 
 # Ch 2.b advanced visualization in matplotlib and seaborn
 Material will be added later
