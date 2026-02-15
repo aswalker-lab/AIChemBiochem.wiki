@@ -22,7 +22,7 @@ Non-parametric tests - those that do not assume the data follows a specific dist
 <br/>
 `ks_stat, ks_p = ks_2samp(data1, data2)`
 <br/>
-`t_stat, t_p = ttest_ind(data1, data2, equal_var=False)`
+`u_stat, u_p = mannwhitneyu(data1, data2, alternative="two-sided")` Two-sided looks for differences in both directions (higher and lower)
 <br/>
 Kolmogorov-Smirnov compares the distributions of the two datasets, while Mann Whitney U ranks all samples from both datasets and then compares those ranks, so it is more to see if one dataset has significantly more samples of a higher rank than the other.
 # Ch 2.b advanced visualization in matplotlib and seaborn
