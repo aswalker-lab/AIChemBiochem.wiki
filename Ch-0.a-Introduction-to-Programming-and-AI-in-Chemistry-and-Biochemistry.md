@@ -14,8 +14,9 @@ AI has been used in almost every subfield of chemistry and biochemistry, more ex
 ## AI in Structural Biology
 AI in structural biology is perhaps one of the most notable successful examples of AI applied to biochemistry. While there were many incremental advances over time (which we will not discuss here), AlphaFold2 was a major advance in the use of AI to predict protein structure from protein sequence (Jumper et al). AlphaFold2 represented the first method capable of accurately predicting protein structure from sequence for many different protein families. Since AlphaFold2, there have been many additional methods reported including AlphaFold3, RoseTTAFold (Baek et al) and RoseTTAFold-All Atom (Krishna et al), ESMFold (Lin et al), Chai (Chai Discovery Team), Boltz (Wohlwend et al), and many others. While AlphaFold2 originally only had support for modeling proteins consisting of the 20 canonical amino acids, some of the more recently reported methods can model posttranslational modifications, noncanonical amino acids, ligands, metal ions, DNA, and RNA, although often with lower accuracy than proteins alone.
 ## AI in Drug Discovery
+AI can be used to predict the molecular properties of compounds from their chemical structures, including bioactivity. Therefore, AI can be used to predict if a molecule will have a certain phenotypic activity (e.g., antimicrobial activity against a specific bacterium or antitumor activity against a certain tumor cell line) or activity against a certain protein target. The latter can be based on models that consider the structure of the protein target and the structure of the compound, otherwise high throughput screening data is generally required to train these models. An example of a model trained on phenotypic data from a high throughput screen can be found in Stokes et al and review of structure based method can be found in Sim et al.
+Similar models can also be used to predict other properties relevant to drug discovery such as toxicity or pharmacokinetic properties.
 ## AI in Protein and Peptide Design
-## AI in 'omics
 ## AI in Synthetic Chemistry
 ## AI in Materials Chemistry
 ## AI in Analytical Chemistry
@@ -35,6 +36,12 @@ Krishna, R.; Wang, J.; Ahern, W.; Sturmfels, P.; Venkatesh, P.; Kalvet, I.; Lee,
 <br/>
 <br/>
 Lin, Z.; Akin, H.; Rao, R.; Hie, B.; Zhu, Z.; Lu, W.; Smetanin, N.; Verkuil, R.; Kabeli, O.; Shmueli, Y.et al. Evolutionary-scale prediction of atomic-level protein structure with a language model. Science 2023, 379 (6637), 1123.
+<br/>
+<br/>
+Sim, J.; Kim, D.; Kim, B.; Choi, J.; Lee, J. Recent advances in AI-driven protein-ligand interaction predictions. Curr Opin Struct Biol 2025, 92, 103020.
+<br/>
+<br/>
+Stokes, J. M.; Yang, K.; Swanson, K.; Jin, W.; Cubillos-Ruiz, A.; Donghia, N. M.; MacNair, C. R.; French, S.; Carfrae, L. A.; Bloom-Ackermann, Z.et al. A Deep Learning Approach to Antibiotic Discovery. Cell 2020, 181 (2), 475.
 <br/>
 <br/>
 Wohlwend, J.; Corso, G.; Passaro, S.; Getz, N.; Reveiz, M.; Leidal, K.; Swiderski, W.; Atkinson, L.; Portnoi, T.; Chinn, I.et al. B<span class="sc">oltz</span>-1 Democratizing Biomolecular Interaction Modeling. bioRxiv 2025, DOI:10.1101/2024.11.19.624167 10.1101/2024.11.19.624167, 2024.11.19.624167.
