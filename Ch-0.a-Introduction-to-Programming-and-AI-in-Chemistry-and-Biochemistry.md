@@ -16,6 +16,8 @@ AI in structural biology is perhaps one of the most notable successful examples 
 ## AI in Drug Discovery
 AI can be used to predict the molecular properties of compounds from their chemical structures, including bioactivity. Therefore, AI can be used to predict if a molecule will have a certain phenotypic activity (e.g., antimicrobial activity against a specific bacterium or antitumor activity against a certain tumor cell line) or activity against a certain protein target. The latter can be based on models that consider the structure of the protein target and the structure of the compound, otherwise high throughput screening data is generally required to train these models. An example of a model trained on phenotypic data from a high throughput screen can be found in Stokes et al and review of structure based method can be found in Sim et al.
 Similar models can also be used to predict other properties relevant to drug discovery such as toxicity or pharmacokinetic properties.
+<br/>
+There are also generative methods that generate molecular structure for a desired bioactivity, either at the phenotypic or protein target level, or that will fit a target pocket in a protein. Examples include Swanson et al and Wang et al.
 ## AI in Protein and Peptide Design
 ## AI in Synthetic Chemistry
 ## AI in Materials Chemistry
@@ -42,6 +44,12 @@ Sim, J.; Kim, D.; Kim, B.; Choi, J.; Lee, J. Recent advances in AI-driven protei
 <br/>
 <br/>
 Stokes, J. M.; Yang, K.; Swanson, K.; Jin, W.; Cubillos-Ruiz, A.; Donghia, N. M.; MacNair, C. R.; French, S.; Carfrae, L. A.; Bloom-Ackermann, Z.et al. A Deep Learning Approach to Antibiotic Discovery. Cell 2020, 181 (2), 475.
+<br/>
+<br/>
+Swanson, K.; Liu, G.; Catacutan, D. B.; Arnold, A.; Zou, J.; Stokes, J. M. Generative AI for designing and validating easily synthesizable and structurally novel antibiotics. Nature Machine Intelligence 2024, 6 (3), 338.
+<br/>
+<br/>
+Wang, J.; Zhang, D. Y.; Budakoti, S.; Dokholyan, N. V. A diffusion-based framework for designing molecules in flexible protein pockets. Sci Adv 2026, 12 (15), eaeb7045.
 <br/>
 <br/>
 Wohlwend, J.; Corso, G.; Passaro, S.; Getz, N.; Reveiz, M.; Leidal, K.; Swiderski, W.; Atkinson, L.; Portnoi, T.; Chinn, I.et al. B<span class="sc">oltz</span>-1 Democratizing Biomolecular Interaction Modeling. bioRxiv 2025, DOI:10.1101/2024.11.19.624167 10.1101/2024.11.19.624167, 2024.11.19.624167.
