@@ -17,8 +17,9 @@ AI in structural biology is perhaps one of the most notable successful examples 
 AI can be used to predict the molecular properties of compounds from their chemical structures, including bioactivity. Therefore, AI can be used to predict if a molecule will have a certain phenotypic activity (e.g., antimicrobial activity against a specific bacterium or antitumor activity against a certain tumor cell line) or activity against a certain protein target. The latter can be based on models that consider the structure of the protein target and the structure of the compound, otherwise high throughput screening data is generally required to train these models. An example of a model trained on phenotypic data from a high throughput screen can be found in Stokes et al and review of structure based method can be found in Sim et al.
 Similar models can also be used to predict other properties relevant to drug discovery such as toxicity or pharmacokinetic properties.
 <br/>
-There are also generative methods that generate molecular structure for a desired bioactivity, either at the phenotypic or protein target level, or that will fit a target pocket in a protein. Examples include Swanson et al and Wang et al.
+There are also generative methods that generate molecular structure for a desired bioactivity, either at the phenotypic or protein target level, or that will fit a target pocket in a protein. Examples include Swanson et al and Wang et al. A remaining challenge is that the generated molecules still need to be synthesized and some methods may generate structures that are challenging or impossible to synthesize.
 ## AI in Protein and Peptide Design
+In addition to predicting protein and peptide structure, AI can also be used to design peptides and proteins that fold into certain structures or bind certain targets. This is the reverse of the protein structure prediction problem, instead of predicting structure from sequence, sequence is predicted from structure. The desired structure can be chosen or can be designed, for example by RFDiffusion (Watson et al). The sequence can be predicted from the structure, for example by ProteinMPNN (Dauparas et al).
 ## AI in Synthetic Chemistry
 ## AI in Materials Chemistry
 ## AI in Analytical Chemistry
@@ -29,6 +30,9 @@ Baek, M.; DiMaio, F.; Anishchenko, I.; Dauparas, J.; Ovchinnikov, S.; Lee, G. R.
 <br/>
 <br/>
 Chai Discovery Team; Boitreaud, J.; Dent, J.; McPartlon, M.; Meier, J.; Reis, V.; Rogozhnikov, A.; Wu, K. Chai-1: Decoding the molecular interactions of life. bioRxiv 2024, DOI:10.1101/2024.10.10.615955 10.1101/2024.10.10.615955, 2024.10.10.615955.
+<br/>
+<br/>
+Dauparas, J.; Anishchenko, I.; Bennett, N.; Bai, H.; Ragotte, R. J.; Milles, L. F.; Wicky, B. I. M.; Courbet, A.; de Haas, R. J.; Bethel, N.et al. Robust deep learning-based protein sequence design using ProteinMPNN. Science 2022, 378 (6615), 49.
 <br/>
 <br/>
 Jumper, J.; Evans, R.; Pritzel, A.; Green, T.; Figurnov, M.; Ronneberger, O.; Tunyasuvunakool, K.; Bates, R.; Zidek, A.; Potapenko, A.et al. Highly accurate protein structure prediction with AlphaFold. Nature 2021, 596 (7873), 583.
@@ -50,6 +54,9 @@ Swanson, K.; Liu, G.; Catacutan, D. B.; Arnold, A.; Zou, J.; Stokes, J. M. Gener
 <br/>
 <br/>
 Wang, J.; Zhang, D. Y.; Budakoti, S.; Dokholyan, N. V. A diffusion-based framework for designing molecules in flexible protein pockets. Sci Adv 2026, 12 (15), eaeb7045.
+<br/>
+<br/>
+Watson, J. L.; Juergens, D.; Bennett, N. R.; Trippe, B. L.; Yim, J.; Eisenach, H. E.; Ahern, W.; Borst, A. J.; Ragotte, R. J.; Milles, L. F.et al. De novo design of protein structure and function with RFdiffusion. Nature 2023, 620 (7976), 1089.
 <br/>
 <br/>
 Wohlwend, J.; Corso, G.; Passaro, S.; Getz, N.; Reveiz, M.; Leidal, K.; Swiderski, W.; Atkinson, L.; Portnoi, T.; Chinn, I.et al. B<span class="sc">oltz</span>-1 Democratizing Biomolecular Interaction Modeling. bioRxiv 2025, DOI:10.1101/2024.11.19.624167 10.1101/2024.11.19.624167, 2024.11.19.624167.
