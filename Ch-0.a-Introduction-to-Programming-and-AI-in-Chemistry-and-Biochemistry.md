@@ -23,6 +23,7 @@ In addition to predicting protein and peptide structure, AI can also be used to 
 ## AI in Synthetic Chemistry
 AI can be used in many ways in synthetic chemistry - predicting molecule reactivity, predicting if a molecule will catalyze a reaction, optimizing reaction conditions, and synthesis planning. Reaction optimization is a good application for AI because reaction condition testing can be automated and an iterative cycle between testing conditions, training a model, and testing conditions again (e.g., Angello et al). Other synthesis applications can be more difficult because they require extensive data about many chemical reactions.
 ## AI in Materials Chemistry
+In addition to predicting properties like bioactivity, AI can also be trained to predict physical properties of molecules. This includes predictions of the properties of materials from the material's structure.
 ## AI in Analytical Chemistry
 # References
 Angello, N. H.; Rathore, V.; Beker, W.; Wolos, A.; Jira, E. R.; Roszak, R.; Wu, T. C.; Schroeder, C. M.; Aspuru-Guzik, A.; Grzybowski, B. A.et al. Closed-loop optimization of general reaction conditions for heteroaryl Suzuki-Miyaura coupling. Science 2022, 378 (6618), 399.
