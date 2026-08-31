@@ -21,11 +21,13 @@ There are also generative methods that generate molecular structure for a desire
 ## AI in Protein and Peptide Design
 In addition to predicting protein and peptide structure, AI can also be used to design peptides and proteins that fold into certain structures or bind certain targets. This is the reverse of the protein structure prediction problem, instead of predicting structure from sequence, sequence is predicted from structure. The desired structure can be chosen or can be designed, for example by RFDiffusion (Watson et al). The sequence can be predicted from the structure, for example by ProteinMPNN (Dauparas et al).
 ## AI in Synthetic Chemistry
+AI can be used in many ways in synthetic chemistry - predicting molecule reactivity, predicting if a molecule will catalyze a reaction, optimizing reaction conditions, and synthesis planning. Reaction optimization is a good application for AI because reaction condition testing can be automated and an iterative cycle between testing conditions, training a model, and testing conditions again (e.g., Angello et al). Other synthesis applications can be more difficult because they require extensive data about many chemical reactions.
 ## AI in Materials Chemistry
 ## AI in Analytical Chemistry
-## AI in Natural Products Chemistry
-## AI Scientists and Lab Automation
 # References
+Angello, N. H.; Rathore, V.; Beker, W.; Wolos, A.; Jira, E. R.; Roszak, R.; Wu, T. C.; Schroeder, C. M.; Aspuru-Guzik, A.; Grzybowski, B. A.et al. Closed-loop optimization of general reaction conditions for heteroaryl Suzuki-Miyaura coupling. Science 2022, 378 (6618), 399.
+<br/>
+<br/>
 Baek, M.; DiMaio, F.; Anishchenko, I.; Dauparas, J.; Ovchinnikov, S.; Lee, G. R.; Wang, J.; Cong, Q.; Kinch, L. N.; Schaeffer, R. D.et al. Accurate prediction of protein structures and interactions using a three-track neural network. Science 2021, 373 (6557), 871.
 <br/>
 <br/>
