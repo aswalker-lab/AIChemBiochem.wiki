@@ -23,8 +23,9 @@ In addition to predicting protein and peptide structure, AI can also be used to 
 ## AI in Synthetic Chemistry
 AI can be used in many ways in synthetic chemistry - predicting molecule reactivity, predicting if a molecule will catalyze a reaction, optimizing reaction conditions, and synthesis planning. Reaction optimization is a good application for AI because reaction condition testing can be automated and an iterative cycle between testing conditions, training a model, and testing conditions again (e.g., Angello et al). Other synthesis applications can be more difficult because they require extensive data about many chemical reactions.
 ## AI in Materials Chemistry
-In addition to predicting properties like bioactivity, AI can also be trained to predict physical properties of molecules. This includes predictions of the properties of materials from the material's structure.
+In addition to predicting properties like bioactivity, AI can also be trained to predict physical properties of molecules. This includes predictions of the properties of materials from the material's structure. See Tang et al for an example.
 ## AI in Analytical Chemistry
+AI is commonly used in analytical chemistry to predict various spectra from molecular structure. These include NMR, IR, and mass spectra. The reverse problem, predicting molecule from spectra, is also an area where AI models have been developed, although this is a more challenging problem. For mass spectra, especially tandem-mass spectrometry, where the molecule will be fragmented, one approach is for the model to predict which bonds in the molecule will be fragmented in order to predict the spectra. This can make predictions more accurate because the model does not have to output a precise m/z value to be correct, because that will be calculated from the predicted fragments (Nowatzky et al).
 # References
 Angello, N. H.; Rathore, V.; Beker, W.; Wolos, A.; Jira, E. R.; Roszak, R.; Wu, T. C.; Schroeder, C. M.; Aspuru-Guzik, A.; Grzybowski, B. A.et al. Closed-loop optimization of general reaction conditions for heteroaryl Suzuki-Miyaura coupling. Science 2022, 378 (6618), 399.
 <br/>
@@ -47,6 +48,9 @@ Krishna, R.; Wang, J.; Ahern, W.; Sturmfels, P.; Venkatesh, P.; Kalvet, I.; Lee,
 Lin, Z.; Akin, H.; Rao, R.; Hie, B.; Zhu, Z.; Lu, W.; Smetanin, N.; Verkuil, R.; Kabeli, O.; Shmueli, Y.et al. Evolutionary-scale prediction of atomic-level protein structure with a language model. Science 2023, 379 (6637), 1123.
 <br/>
 <br/>
+Nowatzky, Y.; Russo, F. F.; Lisec, J.; Kister, A.; Reinert, K.; Muth, T.; Benner, P. FIORA: Local neighborhood-based prediction of compound mass spectra from single fragmentation events. Nat Commun 2025, 16 (1).
+<br/>
+<br/>
 Sim, J.; Kim, D.; Kim, B.; Choi, J.; Lee, J. Recent advances in AI-driven protein-ligand interaction predictions. Curr Opin Struct Biol 2025, 92, 103020.
 <br/>
 <br/>
@@ -54,6 +58,9 @@ Stokes, J. M.; Yang, K.; Swanson, K.; Jin, W.; Cubillos-Ruiz, A.; Donghia, N. M.
 <br/>
 <br/>
 Swanson, K.; Liu, G.; Catacutan, D. B.; Arnold, A.; Zou, J.; Stokes, J. M. Generative AI for designing and validating easily synthesizable and structurally novel antibiotics. Nature Machine Intelligence 2024, 6 (3), 338.
+<br/>
+<br/>
+Tang, Y. H.; Xu, W. B.; Cao, J.; Gao, W. L.; Farrell, S.; Erichson, B.; Mahoney, M. W.; Nonaka, A.; Yao, Z. J. A multimodal large language model for materials science. Nature Machine Intelligence 2026, 8 (4).
 <br/>
 <br/>
 Wang, J.; Zhang, D. Y.; Budakoti, S.; Dokholyan, N. V. A diffusion-based framework for designing molecules in flexible protein pockets. Sci Adv 2026, 12 (15), eaeb7045.
