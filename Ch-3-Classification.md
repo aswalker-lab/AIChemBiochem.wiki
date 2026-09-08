@@ -12,6 +12,17 @@ The models need to predict the class label from some information about the data.
 - One hot encoding (especially for nucleic acid or protein sequences)
 
 One hot encoding involves representing a sequence as a matrix of size NxL where N is the number of possible characters in the sequence and L is the length of the sequence. For example for a protein sequence of only canonical amino acids N=20. A 1 will be present if that position in the sequence is the corresponding character, and 0s will be used to fill the rest of the matrix. You could also simplify this representation - for example classify amino acids by their properties (hydrophobic, hydrophilic, positive charge, negative charge, aromatic) and then one hot encode on these properties for a 5xL matrix.
+<br/>
+In cases where features are nonbinary (e.g. continuous or integers) it can be helpful for model performance to scale or normalize them. This will be discussed in the future.
+# Training
+# Classifiers
+## K Nearest Neighbors
+## Logistic Regression
+## Support Vector Machine Classifier
+## Decision Tree, Random Forest, and Variations
+# Hyperparameters
+# Test/validation/test Splits and Overfitting
+# Metrics for Assessing Classifiers
 # Example code
 Example code for a chemistry example can be found in the github or accessed through the following Colab: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/3_Classifiers/3a%20Classifiers%20for%20Chemistry.ipynb
 <br/>
