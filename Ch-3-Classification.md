@@ -38,7 +38,30 @@ It is also important to consider how the data was split. If there is highly simi
 There are many different metrics that can be used to assess classification accuracy. Some of these are better than others at assessing specific aspects of the model's performance and so it is often helpful to consider multiple metrics. Many classification tasks have imbalanced data sets, where one label is much more common than another. For example, in high throughput screens for drug discovery there will always be many more inactive than active compounds. There are strategies to address this during model training but it is also important to consider it when looking at metrics. Some metrics, such as accuracy, can seem very high for imbalanced datasets. For example a model that predicts that all compounds are inactive will have high accuracy on high throughput screening data but is not very useful. Below are some common metrics and the associated equations:
 <br/>
 Accuracy
+<br/>
 $$a = \frac{correct predictions}{number of predictions}$$
+<br/>
+Balanced accuracy (better than accuracy for imbalanced data sets)
+<br/>
+$$ba = \frac{1}{2}\left(\frac{TP}{FP+FN} + \frac{TN}{TN + FP} \right)$$
+<br/>
+TP is true positives, FP is false positives, FN is false negatives, etc.
+<br/>
+Precision - how many of the things classified as positives are actually positive?
+<br/>
+$$precision = \frac{TP}{TP + FP}$$
+<br/>
+Recall (also called sensitivity) - how many of the positive things are found?
+<br/>
+$$recall = \frac{TP}{TP + FN}$$
+<br/>
+F1 score
+<br/>
+$$F_1 = 2\frac{precision \cdot recall}{precision + recall}$$
+<br/>
+Receiver operating characteristic (ROC) curve - plot of false positive rate (x-axis) vs true positive rate (y-axis). Can take the area under the curve to get a single number metric. 1 indicates perfect classification and a value around 0.5 is expected for random classification.
+<br/>
+Precision recall curve (PRC) - plot of recall (x-axis) vs precision (y-axis), baseline performance for a random classifier will depend on the fraction of positives in the dataset. Like with the ROC, to get a numerical metric, you can also calculate the area under the PRC or area under the curve - area under the base line.
 # Example code
 Example code for a chemistry example can be found in the github or accessed through the following Colab: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/3_Classifiers/3a%20Classifiers%20for%20Chemistry.ipynb
 <br/>
