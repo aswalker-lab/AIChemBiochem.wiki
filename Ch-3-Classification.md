@@ -65,4 +65,6 @@ Precision recall curve (PRC) - plot of recall (x-axis) vs precision (y-axis), ba
 # Example code
 Example code for a chemistry example can be found in the github or accessed through the following Colab: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/3_Classifiers/3a%20Classifiers%20for%20Chemistry.ipynb
 <br/>
-You will need to upload the delaney csv file
+https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/3_Classifiers/3b%20Classifiers%20for%20Biochemistry.ipynb
+<br/>
+You will need to upload the delaney csv file for the chem example and the full_promelt_seq.csv for the biochemistry example.
