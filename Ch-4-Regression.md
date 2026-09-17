@@ -17,7 +17,7 @@ Trees can act as regression models instead of classification. Instead of predict
 # Assessing regression model accuracy
 Metrics for regression include mean absolute error (MAE), root mean squared error (RMSE), R2 score, and pearson's correlation. R2 score can be calculated with the formula:
 <br/>
-$$R^2=1-\frac{SS_res}{SS_tot}$$
+$$R^2=1-\frac{SS_{res}}{SS_{tot}}$$
 <br/>
 $SS_res$ is the residual sum of squares and $SS_tot$ is the total sum of squares (between actual data points and mean across data points).
 # Ridge and Lasso penalties
