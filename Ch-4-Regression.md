@@ -26,5 +26,5 @@ Ridge and lasso penalties can help mitigate overfitting, they can be applied to 
 https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/4_Regression/Regression%20for%20Chemistry.ipynb
 <br/> You will need to upload the delaney dataset.
 <br/>
-https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/4_Regression/Regression%20for%20Chemistry.ipynb
+https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/4_Regression/Regression%20for%20Biochemistry.ipynb
 <br/> You will need to upload the promelt dataset
