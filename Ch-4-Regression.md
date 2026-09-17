@@ -11,6 +11,7 @@ $$\underset{\omega}{min}||X\omega-y||^2_2$$
 <br/>
 This is the same as linear regression that you've learned before (e.g. fitting y=mx+b) but here we have multiple ms ($\omega$) and multiple x values.
 ## Support vector regression
+Support vector regression tries to get all predicted values within a set threshold ($\epsilon$) of the data. Only the data points on the threshold or beyond it will affect the fit, these are the support vectors. The model will prioritize a flat function (even weights) if all data fits within the threshold. As with a support vector classifier, different kernels can be chosen to predict values from transformed features.
 ## Trees
 # Assessing regression model accuracy
 # Ridge and Lasso penalties
