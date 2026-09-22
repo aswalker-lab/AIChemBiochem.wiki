@@ -6,7 +6,7 @@ Models generally perform better if all features fall into similar ranges. Data c
 - Power scaler: fit data to a normal distribution
 - Normalize: scale so data has a norm of 1
 - Robust scaler: scales data according to quantile range, robust to outliers
-Which scaler is best depends on your data, for example if it has outliers.
+<br/>Which scaler is best depends on your data, for example if it has outliers.
 # Dimensionality reduction
 When we have a lot of features, or in other words, when our features occupy a high dimensional space, overfitting becomes more likely. This is because, for most ML models, each feature will be assigned a weight/coefficient so more features mean more weights which makes a model more capable of overfitting. Therefore, to avoid overfitting it may help to reduce the number of features or in other words reduce the dimensionality of our features. One way to do this is by selecting certain features that are not predictive or that are redundant with other features to discard, this is part of feature engineering that will be discussed below. 
 <br/>
