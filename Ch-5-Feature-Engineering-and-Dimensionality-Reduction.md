@@ -1,1 +1,3 @@
+# Dimensionality reduction
+When we have a lot of features, or in other words, when our features occupy a high dimensional space, overfitting becomes more likely. This is because, for most ML models, each feature will be assigned a weight/coefficient so more features mean more weights which makes a model more capable of overfitting. Therefore, to avoid overfitting it may help to reduce the number of features or in other words reduce the dimensionality of our features.
 # Example Code
