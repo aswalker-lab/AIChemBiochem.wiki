@@ -15,3 +15,8 @@ Another common way to reduce dimensionality is by principal component analysis (
 PCA is also useful for visualizing data. We will generally have more than three features, and so it will not be possible to plot the data across all features. With PCA we can reduce the data to two or three dimensions to visualize the data. PCA is a linear transformation of the data, with many data points and many features it becomes less likely that PCA will cleanly separate data that falls into different classes. Because of this some nonlinear transformation methods like tSNE and UMAP have also become popular, when these methods are used to transform data into two dimensions separation between groups in the data become more clear, but disadvantages of these methods are that the global structure that emerges is not trustworthy and sometimes non-meaningful clusters emerge. Therefore tSNE and UMAP are only used for visualization and not for reducing the number of features. Interpretations made from these visualizations should be treated with caution. We will cover how to use tSNE and UMAP during the unsupervised learning lecture.
 # Data leakage
 # Example Code
+Example code for feature scaling and dimensionality reduction:
+<br/>
+Chemistry example: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/5_Feature_Engineering_and_Dimension_reduction/Chem_Dim_Red.ipynb
+<br/>
+Biochemistry example: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/5_Feature_Engineering_and_Dimension_reduction/Biochem_Dim_Red.ipynb
