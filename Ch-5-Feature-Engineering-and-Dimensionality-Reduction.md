@@ -20,3 +20,9 @@ Example code for feature scaling and dimensionality reduction:
 Chemistry example: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/5_Feature_Engineering_and_Dimension_reduction/Chem_Dim_Red.ipynb
 <br/>
 Biochemistry example: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/5_Feature_Engineering_and_Dimension_reduction/Biochem_Dim_Red.ipynb
+<br/>
+Example code for feature engineering and supervised dimensionality reduction:
+<br/>
+Chemistry example: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/5_Feature_Engineering_and_Dimension_reduction/Chem_Feature_Engineering.ipynb
+<br/>
+Biochemistry example: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/5_Feature_Engineering_and_Dimension_reduction/Biochem_Feature_Engineering.ipynb
