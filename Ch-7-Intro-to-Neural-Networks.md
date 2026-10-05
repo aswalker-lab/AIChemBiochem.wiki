@@ -9,6 +9,10 @@ $z = w_1X_1 + w_2X_2 + w_3X_3 + b$
 <br/>
 The weights and bias terms are parameters because they are what will be fit to optimize our neural network's performance.
 # Activation functions
+If there are multiple hidden layers, you must include a nonlinear activation function between hidden layers. The reason for this is that each node does a linear combination of inputs. If multiple linear combinations are stacked on top of each other they can be reduced to a single linear combination, so effectively adding additional layers does not allow the model to learn any more than a single layer. A nonlinear activation function prevents this from happening. Common activation functions include ReLU which outputs z if z > 0 and 0 otherwise or the sigmoid function which outputs the value of the sigmoidal equation applied to z. There are other activation functions as well, see  here for a list and plots of common functions: 
+https://www.v7labs.com/blog/neural-networks-activation-functions
+
+
 # Backpropagation
 # Vanishing and exploding gradients
 # Weight initialization
