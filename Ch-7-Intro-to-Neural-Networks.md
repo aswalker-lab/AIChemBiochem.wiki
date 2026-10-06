@@ -46,4 +46,4 @@ To optimize hyperparameters, GridSearchCV can be used for combinations of a a fe
 # Example Code
 Chemistry example: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/7_Neural_networks/Chemistry_neural_networks.ipynb
 <br/>
-Biochemistry example: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/7_Neural_networks/Biochemistry_neural_networks.ipynb
+Biochemistry example: https://colab.research.google.com/github/aswalker-lab/AIChemBiochem/blob/main/7_Neural_networks/Biochemistry_neural_network.ipynb
