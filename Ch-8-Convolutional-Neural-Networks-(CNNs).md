@@ -3,7 +3,9 @@ Convolutional neural networks (CNNs) are most commonly associated with images, b
 <br/>
 Additional layers can be added between the convolutional layers. The most commonly used are pooling layers, these also slide a kernel across the image but instead of applying a convolution they take the numbers inside that window and either average or find the maximum value, depending on the type of pooling. Pooling layers provide a way to shrink the image, which can help reduce the number of parameters while still retaining the most important information in the image. Max pooling is more commonly used than average pooling. Pooling can either be done after every convolution or after a few convolutions have been applied in a row. Batch normalization layers (BatchNorm) can also be used after convolution layers to put kernel outputs on a similar scale to make training more stable. Generally we want the size of the image to decrease and the number of kernels to increase as we move deeper in the network.
 <br/>
+<br/>
 After going through the CNN, the output from the last layer is flattened. Meaning it is turned into a 1D vector from each of the kernel outputs from the previous layer (which will be the dimensions of the image after convolution x the output size). This linear representation can then be passed to a one or more fully connected layers to be further processed before being passed to an output layer.
+<br/>
 <br/>
 The following websites have some nice visualizations of how CNNs work if you want more information: 
 https://medium.com/thedeephub/convolutional-neural-networks-a-comprehensive-guide-5cc0b5eae175 and https://poloclub.github.io/cnn-explainer/
