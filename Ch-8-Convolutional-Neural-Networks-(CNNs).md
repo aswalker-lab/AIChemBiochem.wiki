@@ -11,5 +11,7 @@ The following websites have some nice visualizations of how CNNs work if you wan
 https://medium.com/thedeephub/convolutional-neural-networks-a-comprehensive-guide-5cc0b5eae175 and https://poloclub.github.io/cnn-explainer/
 
 # 1D Convolutional Neural Networks
+1D convolutional neural networks can be used for sequences or spectra. For spectra, they are binned and if there is a peak within a bin the intensity of that peak or a binary indication of peak presence can be used. For sequences they are one hot encoded with each character getting its own channel for input to the CNN. In the case of sequences, early layers in the CNN can learn sequence motifs that are important for predicting the target value.
 # Optimizing hyperparameters with Optuna
+Optuna can be used to optimize or tune hyperparameters for a neural network, both those related to the neural network architecture and the training hyperparameters such as learning rate. 
 # Example code
