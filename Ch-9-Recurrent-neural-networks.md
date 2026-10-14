@@ -1,5 +1,11 @@
 # Tokenization
-Recurrent neural networks (RNNs) process input sequences, including of text-based inputs like natural language, SMILES strings, and protein or nucleic acid sequences. 
+Recurrent neural networks (RNNs) process input sequences, including of text-based inputs like natural language, SMILES strings, and protein or nucleic acid sequences. For these text based inputs it is often helpful to tokenize them, which involves breaking the text sequencing into parts. The most basic way to do this would be to tokenize for each individual character but then the model has to learn how that character's meaning changes depending on what other characters are next to it. For example in SMILES strings a "C" can indicate a carbon atom or it can be the first character in the symbol for chlorine, "Cl". To make it so that our network does not have to learn this we can tokenize our SMILES string so that there is a token for all two character atom symbols. This would be considered an atom-level tokenization of a SMILES string. We can also go further and tokenize common substrings, for example "C(=O)O" is a carboxylic acid group. For simplicity in this class we will focus on atom-level tokenization, if you want to read more about tokenization for common substructures, see: https://pubs.acs.org/jcisd8/article/61/4/1560/849860/SMILES-Pair-Encoding-A-Data-Driven-Substructure as an example.
+<br/>
+<br/>
+For nucleic acid and protein sequences, these are more commonly tokenized at the character level. However you could tokenize common motifs or set a specific length for each token, this would be tokenization by k-mer where k is the length of the token. For this class we will use tokenization and the individual base or amino acid level.
+<br/>
+<br/>
+Once we have our tokenization strategy determined, we create a vocabulary which is the full set of tokens. In addition to tokens from our actual dataset this can include special tokens such as <PAD> tokens to make all sequences the same length of <UNK> which we can use for rare tokens or unrecognized tokens in the test set that were not present in the training set and therefore not included in our vocabulary. Each token in the vocabulary is assigned an index.
 # Recurrent neural networks
 # Long Short-Term Memory (LSTM)
 # Example code
